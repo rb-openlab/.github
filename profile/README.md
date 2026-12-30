@@ -1,4 +1,6 @@
-<img src="https://raw.githubusercontent.com/rb-openlab/.github/main/profile/banner.png" alt="RB OpenLab: open projects that anyone can use, learn from and improve" width="100%">
+<img src="https://raw.githubusercontent.com/rb-openlab/.github/main/profile/banner.png" alt="RB OpenLab" width="100%">
+
+Open projects that anyone can use, learn from and improve.
 
 ## Flight tracker
 
